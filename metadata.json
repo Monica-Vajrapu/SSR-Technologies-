@@ -1,0 +1,6 @@
+{
+  "name": "SSR Technologies",
+  "description": "Course platform, lab & library membership card portal, student dashboard, and institute administration suite for SSR Technologies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
